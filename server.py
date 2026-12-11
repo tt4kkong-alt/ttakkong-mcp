@@ -12,7 +12,7 @@ from fastmcp import FastMCP
 
 HOST = "0.0.0.0"
 PORT = int(os.getenv("PORT", "8001"))
-SAVED_NOTICES_PATH = Path(os.getenv("SAVED_NOTICES_PATH", "/app/saved_notices.jsonl"))
+SAVED_NOTICES_PATH = Path(os.getenv("SAVED_NOTICES_PATH", "/tmp/saved_notices.jsonl"))
 
 DEFAULT_NOTICE_URLS = [
     "https://www.smu.ac.kr/kor/life/notice.do",
